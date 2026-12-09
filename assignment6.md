@@ -3,9 +3,11 @@
 Taylor Grabowski
 
 ## Published charts
-[Housing](https://www.datawrapper.de/_/AUZTi/)
-[Education](https://www.datawrapper.de/_/5gqse/)
-[Business](https://www.datawrapper.de/_/dl1Sg/)
+[Housing](https://www.datawrapper.de/_/5sHoa/)
+
+[Education](https://www.datawrapper.de/_/pum7T/)
+
+[Business](https://www.datawrapper.de/_/Kw5eX/)
 
 Each chart shows the number of D.C. Council bills in that category at each legislative status: New, Under Council Review, Enacted, Under Congressional Review, Official Law. Withdrawn bills are excluded, and statuses with zero bills are still shown.
 
